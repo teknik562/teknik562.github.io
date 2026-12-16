@@ -12,13 +12,14 @@
 
 <article id="en">
 <h1>Kilometrix privacy policy</h1>
-<p class="meta">Effective date: 3 November 2026</p>
+<p class="meta">Effective date: 15 December 2026</p>
 
-<p>Kilometrix is an Android app for logging the charging and energy use of your vehicles. It is developed by an individual developer (“we”, contact: <a href="mailto:teknik0562@gmail.com">teknik0562@gmail.com</a>). This policy explains what data the app handles, where it is kept and how you can delete it.</p>
+<p>Kilometrix is an Android app for logging the charging, refuelling and energy use of your vehicles. It is developed by an individual developer (“we”, contact: <a href="mailto:teknik0562@gmail.com">teknik0562@gmail.com</a>). This policy explains what data the app handles, where it is kept and how you can delete it.</p>
 
 <h2>Summary</h2>
 <ul>
-<li>Your vehicles, charge records and readings are stored <strong>only on your phone</strong>.</li>
+<li>Your vehicles, charge and refuel records and readings are stored <strong>only on your phone</strong>.</li>
+<li>Your phone’s location is used <strong>only if you allow it</strong>, only to tag a new refuel record, and is never sent to our server.</li>
 <li>Connecting a Tesla account and Google Drive backup are <strong>optional</strong>.</li>
 <li>If you connect a Tesla account, our server stores only what it needs to fetch data for you: encrypted Tesla tokens, your vehicles’ VINs, your credits and a request log. Vehicle data (including location) passes through the server to your phone and is <strong>not stored</strong> on the server.</li>
 <li>No ads, no analytics or tracking SDKs, and we never sell or share your data for advertising.</li>
@@ -26,7 +27,9 @@
 </ul>
 
 <h2>1. Data stored on your phone</h2>
-<p>Vehicles you add, charge records (date, state of charge, energy, price, provider, location category), vehicle readings (odometer, state of charge, range, charging status and, for Tesla vehicles, the vehicle’s location), saved home/work locations, your settings and any vehicle photo you choose. This data stays in the app’s private storage on your device and is not sent to us. Vehicle photo background removal runs on the device (Google ML Kit). Uninstalling the app deletes this data.</p>
+<p>Vehicles you add, charge records (date, state of charge, energy, price, provider, location category), refuel records (date, odometer, fuel, litres, price, station and, if you allow it, location), vehicle readings (odometer, state of charge, range, charging status and, for Tesla vehicles, the vehicle’s location), saved home/work locations, your settings and any vehicle photo you choose. This data stays in the app’s private storage on your device and is not sent to us. Vehicle photo background removal runs on the device (Google ML Kit). Uninstalling the app deletes this data.</p>
+<p><strong>Phone location (optional).</strong> When you add a new refuel record, the app can save where you refuelled. The location permission (approximate and precise) is requested only when you tap <em>Add location</em> in the refuel form; once you allow it, the app reads the phone’s current location for each new refuel record, and you can remove it from the record before saving. It is never added to past records, is not collected in the background, and is stored only with the refuel record on your phone (and in your Drive backup, if you turn it on). It is not sent to us or to anyone else. You can withdraw the permission at any time in Android settings.</p>
+<p>If you import refuel records from a Fuelio CSV file, the file you choose is read on your phone; only the vehicle name, fuel type and refuel records are taken from it, and nothing is sent to us.</p>
 
 <h2>2. Google Drive backup (optional)</h2>
 <p>If you turn on Drive backup, the app saves a copy of the data above to the hidden app-data folder of <strong>your own</strong> Google Drive (<code>drive.appdata</code> permission; the app cannot see your other files). The app also reads your Google account’s email address to show which account is used. We do not have access to your Drive. You can delete the backup in Google Drive → Settings → Manage apps → Kilometrix → Delete hidden app data.</p>
@@ -76,13 +79,14 @@
 
 <article id="tr" lang="tr">
 <h1>Kilometrix gizlilik politikası</h1>
-<p class="meta">Yürürlük tarihi: 3 Kasım 2026</p>
+<p class="meta">Yürürlük tarihi: 15 Aralık 2026</p>
 
-<p>Kilometrix, araçlarının şarj ve enerji tüketimini kaydetmeye yarayan bir Android uygulamasıdır. Bireysel bir geliştirici tarafından geliştirilir (“biz”, iletişim: <a href="mailto:teknik0562@gmail.com">teknik0562@gmail.com</a>). Bu politika, uygulamanın hangi verileri işlediğini, nerede tuttuğunu ve nasıl silebileceğini açıklar.</p>
+<p>Kilometrix, araçlarının şarj, yakıt dolumu ve enerji tüketimini kaydetmeye yarayan bir Android uygulamasıdır. Bireysel bir geliştirici tarafından geliştirilir (“biz”, iletişim: <a href="mailto:teknik0562@gmail.com">teknik0562@gmail.com</a>). Bu politika, uygulamanın hangi verileri işlediğini, nerede tuttuğunu ve nasıl silebileceğini açıklar.</p>
 
 <h2>Özet</h2>
 <ul>
-<li>Araçların, şarj kayıtların ve ölçümlerin <strong>sadece telefonunda</strong> saklanır.</li>
+<li>Araçların, şarj ve yakıt dolumu kayıtların ve ölçümlerin <strong>sadece telefonunda</strong> saklanır.</li>
+<li>Telefonunun konumu <strong>sadece izin verirsen</strong> ve sadece yeni bir yakıt dolumu kaydına eklemek için kullanılır; sunucumuza hiçbir zaman gönderilmez.</li>
 <li>Tesla hesabı bağlamak ve Google Drive yedeği <strong>isteğe bağlıdır</strong>.</li>
 <li>Tesla hesabı bağlarsan sunucumuz sadece veri çekmek için gerekenleri saklar: şifreli Tesla anahtarları, araçların VIN’i, kredilerin ve istek kaydı. Araç verisi (konum dahil) sunucudan geçip telefonuna gelir, sunucuda <strong>saklanmaz</strong>.</li>
 <li>Reklam, analiz ya da izleme SDK’sı yoktur; verilerin satılmaz ve reklam için paylaşılmaz.</li>
@@ -90,7 +94,9 @@
 </ul>
 
 <h2>1. Telefonunda saklanan veriler</h2>
-<p>Eklediğin araçlar, şarj kayıtları (tarih, şarj yüzdesi, enerji, fiyat, sağlayıcı, konum türü), araç ölçümleri (kilometre, şarj yüzdesi, menzil, şarj durumu ve Tesla araçlarda aracın konumu), kaydettiğin ev/iş konumları, ayarların ve seçtiğin araç fotoğrafı. Bu veriler uygulamanın cihazdaki özel alanında kalır, bize gönderilmez. Araç fotoğrafının arka planı cihazda kaldırılır (Google ML Kit). Uygulamayı kaldırınca bu veriler silinir.</p>
+<p>Eklediğin araçlar, şarj kayıtları (tarih, şarj yüzdesi, enerji, fiyat, sağlayıcı, konum türü), yakıt dolumu kayıtları (tarih, kilometre, yakıt, litre, fiyat, istasyon ve izin verirsen konum), araç ölçümleri (kilometre, şarj yüzdesi, menzil, şarj durumu ve Tesla araçlarda aracın konumu), kaydettiğin ev/iş konumları, ayarların ve seçtiğin araç fotoğrafı. Bu veriler uygulamanın cihazdaki özel alanında kalır, bize gönderilmez. Araç fotoğrafının arka planı cihazda kaldırılır (Google ML Kit). Uygulamayı kaldırınca bu veriler silinir.</p>
+<p><strong>Telefon konumu (isteğe bağlı).</strong> Yeni bir yakıt dolumu eklerken uygulama dolumun nerede yapıldığını kaydedebilir. Konum izni (yaklaşık ve kesin) sadece dolum formunda <em>Konum ekle</em>’ye dokununca istenir; izin verdikten sonra her yeni dolum kaydında telefonun o anki konumu okunur, kaydetmeden önce kayıttan kaldırabilirsin. Geçmiş kayıtlara eklenmez, arka planda toplanmaz ve sadece telefonundaki dolum kaydıyla (açtıysan Drive yedeğinde de) saklanır. Bize ya da başka birine gönderilmez. İzni istediğin zaman Android ayarlarından geri alabilirsin.</p>
+<p>Fuelio CSV dosyasından dolum aktarırsan seçtiğin dosya telefonunda okunur; dosyadan sadece araç adı, yakıt türü ve dolum kayıtları alınır, bize hiçbir şey gönderilmez.</p>
 
 <h2>2. Google Drive yedeği (isteğe bağlı)</h2>
 <p>Drive yedeğini açarsan uygulama yukarıdaki verilerin bir kopyasını <strong>kendi</strong> Google Drive’ının gizli uygulama klasörüne kaydeder (<code>drive.appdata</code> izni; uygulama diğer dosyalarını göremez). Hangi hesabın kullanıldığını göstermek için Google hesabının e-posta adresi de okunur. Drive’ına bizim erişimimiz yoktur. Yedeği Google Drive → Ayarlar → Uygulamaları yönet → Kilometrix → Gizli uygulama verilerini sil yoluyla silebilirsin.</p>
